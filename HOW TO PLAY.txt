@@ -1,0 +1,33 @@
+P4: Ping Pong Pool Parkour, for Mac
+
+You need a Mac with an Apple chip (M1 or newer) and macOS 13 or newer.
+
+THE FIRST START
+1. Open P4. The Mac says it can't check the app. Click Done.
+2. Open System Settings > Privacy & Security, scroll down and click
+   Open Anyway next to P4, then confirm.
+3. From now on it starts like any other app. Any key skips the intro.
+If it asks to find devices on your local network, click Allow. LAN Match needs that.
+
+CONTROLS                       Mouse and keyboard      Gamepad
+Move and look                  WASD, mouse             Sticks
+Jump, and again in the air     Space                   A
+Slide, ride walls, climb       Hold Option             Hold B
+Dash                           Shift                   LB
+Swing                          Hold left mouse,        Hold RT,
+                               let go to hit           let go to hit
+Look at the ball               Hold right mouse        Hold LT
+Ult, when the ring is full     Q                       RB
+
+A mouse works much better than a trackpad. Ctrl slides too.
+C swaps your character, X changes your noodle's color. Esc opens the menu
+(restart, sensitivity, music, sounds, full screen, resolution, every key, quit).
+Let go when the ring closes on the gold band. That's a Perfect.
+New to it? Start with Tutorial, it teaches every move. In Practice, 1 to 5 set how hard the partner serves, T switches it off.
+Runs slowly? Esc, Settings, and pick a lower resolution.
+
+AGAINST A FRIEND (same wifi or router, same version. Mac and Windows can play each other)
+Player 1: LAN Match, Host a game, pick a map.
+Player 2: LAN Match, click the game that shows up.
+If nothing shows up: Type an address, and enter the one player 1 sees. Guest wifi usually doesn't work.
+On a Mac also look in System Settings > Privacy & Security > Local Network: P4 has to be switched on.
