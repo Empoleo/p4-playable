@@ -39,7 +39,7 @@ For Macs with an Apple chip (M1 or newer) and macOS 13 or newer.
 **Let go when the ring closes on the gold band.** The better your timing, the faster the ball gets.
 
 **C** swaps your character. **X** changes your noodle's color. **Esc** opens the menu: restart, sensitivity, music, sounds, full screen,
-resolution, every key, quit.
+resolution, your own keys, quit.
 
 New to it? Start with **Tutorial**, it teaches every move, one at a time. In **Practice**, **1 to 5** set how hard the partner serves, and **T** switches it off.
 
