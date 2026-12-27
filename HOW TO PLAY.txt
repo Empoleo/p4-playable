@@ -19,7 +19,17 @@ C swaps your character, X changes your noodle's color. Esc opens the menu
 Let go when the ring closes on the gold band. That's a Perfect.
 New to it? Start with Tutorial, it teaches every move. In Practice, 1 to 5 set how hard the partner serves, T switches it off.
 
-AGAINST A FRIEND (same wifi or router, same version on both PCs)
+UPDATES
+When there's a new version, the menu's first page says so. Click it, and the game gets what changed and starts again.
+
+AGAINST A FRIEND (same version for both)
+Pick a username on the first page, your friend sees it in the match.
+
+On the same wifi or router:
 PC 1: LAN Match, Host a game, pick a map. If Windows asks about the network, click Allow.
 PC 2: LAN Match, click the game that shows up.
 If nothing shows up: Type an address, and enter the one PC 1 shows. Guest wifi usually doesn't work.
+
+Over the internet:
+You: Online Match, Host on this PC, pick a map, and send your friend the code. Only give it to friends, it has your IP address in it.
+Your friend: Online Match, Type a code.
