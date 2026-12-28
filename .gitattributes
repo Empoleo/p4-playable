@@ -3,3 +3,8 @@
 *.jpg binary
 *.md text eol=lf
 *.txt -text
+*.webp binary
+# Only for the page on GitHub, not in the download.
+README.md export-ignore
+.gitattributes export-ignore
+pictures export-ignore
