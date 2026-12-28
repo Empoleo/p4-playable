@@ -13,7 +13,7 @@
 
 - **Slide on everything.** Floors, ramps, walls, even upside down through a loop. Down a ramp you get faster, up a ramp you take off.
 - **Swing on time.** The game goes into slow-mo while you aim. Let go when the ring closes on the gold band: the better your timing, the faster the ball gets.
-- **Score.** Hit the ball into the other side's goal, and keep it out of yours. The first to five wins.
+- **Score.** Hit the ball into the other side's goal, and keep it out of yours. The first to five wins, unless the host picks another number.
 - **Fill your ring.** Playing and hitting the ball charges your ult, and everybody has their own.
 
 ## Pick a swimmer
@@ -52,7 +52,7 @@ Windows and Mac play each other. You all need the same version of the game.
 
 1. One of you hosts a game from the menu and picks a map.
 2. **On the same wifi** the others see it in their menu. **Over the internet** the host sends them the code and they type it in.
-3. Two against two works too. Bots take the free seats.
+3. Two against two works too. Bots take the free seats, and the host sets the rules.
 
 Only give the code to friends, it has your IP address in it.
 

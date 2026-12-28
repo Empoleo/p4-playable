@@ -15,9 +15,9 @@ Look at the ball               Hold right mouse        Hold LT
 Ult, when the ring is full     Q                       RB
 
 C swaps your character, X changes your noodle's color. Esc opens the menu
-(restart, sensitivity, music, sounds, full screen, resolution, every key, quit).
+(restart, sensitivity, music, sounds, screen, graphics, UI size, every key, quit).
 Let go when the ring closes on the gold band. That's a Perfect.
-New to it? Start with Tutorial, it teaches every move. In Practice, 1 to 5 set how hard the partner serves, T switches it off.
+New to it? Start with Tutorial, it teaches every move. K skips a lesson. In Practice, 1 to 5 set how hard the partner serves, T switches it off.
 
 UPDATES
 When there's a new version, the menu's first page says so. Click it, and the game gets what changed and starts again.
@@ -26,14 +26,19 @@ AGAINST A FRIEND (same version for both)
 Pick a username on the first page, your friend sees it in the match.
 
 On the same wifi or router:
-PC 1: LAN Match, Host a game, pick a map. If Windows asks about the network, click Allow.
-PC 2: LAN Match, click the game that shows up.
-If nothing shows up: Type an address, and enter the one PC 1 shows. Guest wifi usually doesn't work.
+PC 1: Multiplayer, Host a game, pick a map. If Windows asks about the network, click Allow.
+PC 2: Multiplayer, click the game that shows up.
+PC 1: Start the match.
+If nothing shows up: Type a code, and enter the one PC 1 shows. Guest wifi usually doesn't work.
 
 Over the internet:
-You: Online Match, Host on this PC, pick a map, and send your friend the code. Only give it to friends, it has your IP address in it.
-Your friend: Online Match, Type a code.
+You: Multiplayer, Host a game, pick a map, and send your friend the code. Only give it to friends, it has your IP address in it.
+Your friend: Multiplayer, Type a code. Then you start the match.
 
-Two against two, over the internet:
-You: Online 2v2, Host on this PC, pick a map, send the code to up to three friends, then Start the match. Bots take the free seats.
-Your friends: Online 2v2, Type a code.
+Two against two:
+You: Multiplayer, Host a game, switch to 2v2, pick a map, send the code to up to three friends. Drag people to other seats if you like, then Start the match. Bots take the free seats.
+Your friends: Multiplayer, Type a code.
+
+RULES
+The host sets them in the lobby under Rules and map: the bots' level, goals to win, how fast ults charge, ball speed, knockdowns. For a bot match they're under the maps.
+Esc in a match, Back to the lobby: the host takes everybody back to change something.
