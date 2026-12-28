@@ -30,6 +30,10 @@ Runs slowly? Esc, Settings, and pick lower graphics or a lower resolution.
 UPDATES
 When there's a new version, the menu's first page says so. Click it, and the game gets what changed and starts again.
 
+AFTER A MATCH
+The best moment comes back as The Fin-isher, then everybody's stats. Space skips the replay, and turns the page on the stats.
+Tab puts the stats away, B plays again. The best player keeps the Golden Noodle for the next match.
+
 AGAINST A FRIEND (same version for both. Mac and Windows can play each other)
 Pick a username on the first page, your friend sees it in the match.
 
