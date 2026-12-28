@@ -23,7 +23,7 @@
 	<key>CFBundleSignature</key>
 	<string></string>
 	<key>CFBundleVersion</key>
-	<string>20</string>
+	<string>24</string>
 	<key>DTPlatformBuild</key>
 	<string>14C18</string>
 	<key>DTPlatformName</key>
@@ -63,6 +63,11 @@
 	<true/>
 <key>NSLocalNetworkUsageDescription</key>
 <string>P4 looks for other players on your wifi or router, so you can play a LAN match.</string>
+<key>LSEnvironment</key>
+<dict>
+<key>GODOT_MTL_SHADER_LOAD_STRATEGY</key>
+<string>lazy</string>
+</dict>
 
 </dict>
 </plist>
