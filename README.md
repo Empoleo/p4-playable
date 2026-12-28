@@ -1,57 +1,101 @@
-# P⁴: Ping Pong Pool Parkour, for Mac
+<p align="center"><img src="https://raw.githubusercontent.com/Empoleo/p4-playable/main/pictures/banner.webp" alt="P⁴, Ping Pong Pool Parkour: six swimmers in sea animal costumes leap at a giant beach ball" width="100%"></p>
 
-![Pool Pill, a see-through water park tube floating on the sea](pool_pill.jpg)
+<p align="center"><b>Ping pong with pool noodles, a giant beach ball and a water park to slide through.</b><br>
+1v1 and 2v2, against friends or bots. There's nothing to install.</p>
 
-This is the Mac version. The Windows one is on the [front page](https://github.com/Empoleo/p4-playable). They can play against each other.
+<p align="center">
+<a href="https://github.com/Empoleo/p4-playable/archive/refs/heads/main.zip"><img src="https://raw.githubusercontent.com/Empoleo/p4-playable/main/pictures/get_windows.webp" alt="Download for Windows" width="48%"></a>
+<a href="https://github.com/Empoleo/p4-playable/archive/refs/heads/mac.zip"><img src="https://raw.githubusercontent.com/Empoleo/p4-playable/main/pictures/get_mac.webp" alt="Download for Mac" width="48%"></a><br>
+<sub>First start on <a href="#first-start-on-windows">Windows</a> or <a href="#first-start-on-a-mac">Mac</a>: your computer doesn't know the game yet and asks once.</sub>
+</p>
 
-## [Download the game for Mac](https://github.com/Empoleo/p4-playable/archive/refs/heads/mac.zip)
+## How it plays
 
-You need a Mac with an Apple chip (M1 or newer) and macOS 13 or newer.
+- **Slide on everything.** Floors, ramps, walls, even upside down through a loop. Down a ramp you get faster, up a ramp you take off.
+- **Swing on time.** The game goes into slow-mo while you aim. Let go when the ring closes on the gold band: the better your timing, the faster the ball gets.
+- **Score.** Hit the ball into the other side's goal, and keep it out of yours. The first to five wins.
+- **Fill your ring.** Playing and hitting the ball charges your ult, and everybody has their own.
 
-1. Unzip it, move **P4** into **Applications** and open it there. The Mac says it can't check the app, because it isn't registered with Apple. Click **Done**.
-2. Open **System Settings > Privacy & Security**, scroll down, click **Open Anyway** and confirm.
-3. From now on it starts like any other app. If it asks about your local network, click **Allow**: LAN Match needs that.
+## Pick a swimmer
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><img src="https://raw.githubusercontent.com/Empoleo/p4-playable/main/pictures/shark.webp" alt="Shark" width="260"><br>Dives into the floor, swims to the ball as nothing but a fin, and leaps out right next to it.</td>
+<td width="33%" align="center" valign="top"><img src="https://raw.githubusercontent.com/Empoleo/p4-playable/main/pictures/dolphin.webp" alt="Dolphin" width="260"><br>One long dash with the noodle up. Steer it into the ball.</td>
+<td width="33%" align="center" valign="top"><img src="https://raw.githubusercontent.com/Empoleo/p4-playable/main/pictures/octopus.webp" alt="Octopus" width="260"><br>Throws four long arms. One that grabs the ball pulls him to it, and hits in a row get faster.</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><img src="https://raw.githubusercontent.com/Empoleo/p4-playable/main/pictures/angler.webp" alt="Angler" width="260"><br>Her light pulls the ball in. Then it floats over her head until she shoots it back, hard.</td>
+<td width="33%" align="center" valign="top"><img src="https://raw.githubusercontent.com/Empoleo/p4-playable/main/pictures/puffer.webp" alt="Puffer" width="260"><br>Puffs up, and the ball sticks to him. Then he lets the air out and flies off with it.</td>
+<td width="33%" align="center" valign="top"><img src="https://raw.githubusercontent.com/Empoleo/p4-playable/main/pictures/mermaid.webp" alt="Mermaid" width="260"><br>Turns into a real one. Her starfish grab the ball and push it wherever she looks.</td>
+</tr>
+</table>
+
+## Four courts
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><img src="https://raw.githubusercontent.com/Empoleo/p4-playable/main/pictures/pool_pill.webp" alt="Pool Pill" width="400"><br>A see-through tube floating on the sea. You can ride all the way around it.</td>
+<td width="50%" align="center" valign="top"><img src="https://raw.githubusercontent.com/Empoleo/p4-playable/main/pictures/rooftop.webp" alt="Rooftop" width="400"><br>A water park on top of the city.</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><img src="https://raw.githubusercontent.com/Empoleo/p4-playable/main/pictures/polar_plunge.webp" alt="Polar Plunge" width="400"><br>A half pipe of ice, bent into a ring.</td>
+<td width="50%" align="center" valign="top"><img src="https://raw.githubusercontent.com/Empoleo/p4-playable/main/pictures/rapids.webp" alt="Rapids" width="400"><br>A river full of driftwood. Slide on it, or dive under.</td>
+</tr>
+</table>
+
+Every court has a bigger version for 2v2.
+
+## Play with friends
+
+Windows and Mac play each other. You all need the same version of the game.
+
+1. One of you hosts a game from the menu and picks a map.
+2. **On the same wifi** the others see it in their menu. **Over the internet** the host sends them the code and they type it in.
+3. Two against two works too. Bots take the free seats.
+
+Only give the code to friends, it has your IP address in it.
+
+<details>
+<summary>Nobody gets in?</summary>
+
+- If Windows or the Mac asks about the network, click **Allow**.
+- Turn off a VPN on the hosting side, or let somebody else host.
+- Guest wifi usually keeps computers apart.
+- Some routers need UDP port 24840 opened by hand.
+
+</details>
 
 ## Controls
 
 | | Mouse and keyboard | Gamepad |
 |---|---|---|
-| Move and look | WASD, mouse | Sticks |
-| Jump, and again in the air | Space | A |
-| Slide, ride walls, climb | Hold Option | Hold B |
-| Dash | Shift | LB |
-| Swing | Hold left mouse, let go to hit | Hold RT, let go |
-| Look at the ball | Hold right mouse | Hold LT |
-| Ult, when the ring is full | Q | RB |
+| Move and look | <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>, mouse | Sticks |
+| Jump, and again in the air | <kbd>Space</kbd> | <kbd>A</kbd> |
+| Slide, ride walls, climb | Hold <kbd>Ctrl</kbd> (on a Mac <kbd>Option</kbd>) | Hold <kbd>B</kbd> |
+| Dash | <kbd>Shift</kbd> | <kbd>LB</kbd> |
+| Swing | Hold left mouse, let go to hit | Hold <kbd>RT</kbd>, let go |
+| Look at the ball | Hold right mouse | Hold <kbd>LT</kbd> |
+| Ult, when the ring is full | <kbd>Q</kbd> | <kbd>RB</kbd> |
 
-A mouse works much better than a trackpad. **Esc** opens the menu. If it runs slowly, pick a lower resolution under Settings there. New to it? Start with **Tutorial**.
+<kbd>Esc</kbd> opens the settings, your own keys too. New to it? Start with **Tutorial**, it teaches every move, one at a time.
 
-## Against a friend
+## First start on Windows
 
-Both of you need the same version of the game. Mac and Windows can play each other. Pick a **username** on the menu's first page, your friend sees it in the match.
+1. Unzip it anywhere and start **P4.exe**.
+2. If Windows says it doesn't know the app, click **More info**, then **Run anyway**.
 
-**On the same wifi or router**
+## First start on a Mac
 
-1. One of you picks **LAN Match**, then **Host a game**, then a map.
-2. The other picks **LAN Match** and clicks the game that shows up. If nothing shows up, pick **Type an address** and enter the one the
-   host sees.
-3. If a Mac finds nobody, look in **System Settings > Privacy & Security > Local Network**: P4 has to be switched on there.
+For Macs with an Apple chip (M1 or newer) and macOS 13 or newer.
 
-**Over the internet** (new, still a prototype)
-
-1. One of you picks **Online Match**, then **Host on this PC**, then a map, and sends the other one the code. Only give it to friends, it has your IP address in it.
-2. The other picks **Online Match**, then **Type a code**.
-3. If nobody gets in: turn off a VPN on the hosting side, or let the other one host. Some routers need UDP port 24840 opened by hand.
-
-**Two against two** (new, only over the internet)
-
-1. One of you picks **Online 2v2**, then **Host on this PC**, then a map, and sends the code to up to three friends.
-2. The others pick **Online 2v2**, then **Type a code**.
-3. The host presses **Start the match** when everybody is in. Bots take the free seats. Every map has its own 2v2 version.
+1. Unzip it and open **P4**. The Mac says it can't check the app, because it isn't registered with Apple. Click **Done**.
+2. Open **System Settings > Privacy & Security**, scroll down, click **Open Anyway** and confirm. That's only the first time.
+3. If it asks about your local network, click **Allow**. Playing with friends needs that.
+4. Move P4 into **Applications**. Only there it can update itself.
 
 ## Updates
 
-When there's a new version, the menu's first page says so. One click, and the game gets what changed and starts again. For that, P4 has to be in **Applications**. A copy from before December 27, 2026 can't do that yet,
-download it once more.
+The game updates itself: when there's a new version, the menu's first page says so. One click and it starts again with everything new.
 
-Made with [Godot](https://godotengine.org), licenses in [LICENSES.txt](LICENSES.txt).
+It's still being made, so things change a lot. Made with [Godot](https://godotengine.org), licenses in [LICENSES.txt](LICENSES.txt).
