@@ -15,6 +15,7 @@
 - **Swing on time.** The game goes into slow-mo while you aim. Let go when the ring closes on the gold band: the better your timing, the faster the ball gets.
 - **Score.** Hit the ball into the other side's goal, and keep it out of yours. The first to five wins, unless the host picks another number.
 - **Fill your ring.** Playing and hitting the ball charges your ult, and everybody has their own.
+- **Watch it back.** After a match the best moment returns as *The Fin-isher*, then come everybody's stats. The best player takes the Golden Noodle into the next match.
 
 ## Pick a swimmer
 
