@@ -43,6 +43,12 @@ Both of you need the same version of the game. Mac and Windows can play each oth
 2. The other picks **Online Match**, then **Type a code**.
 3. If nobody gets in: turn off a VPN on the hosting side, or let the other one host. Some routers need UDP port 24840 opened by hand.
 
+**Two against two** (new, only over the internet)
+
+1. One of you picks **Online 2v2**, then **Host on this PC**, then a map, and sends the code to up to three friends.
+2. The others pick **Online 2v2**, then **Type a code**.
+3. The host presses **Start the match** when everybody is in. Bots take the free seats. Every map has its own 2v2 version.
+
 ## Updates
 
 When there's a new version, the menu's first page says so. One click, and the game gets what changed and starts again. For that, P4 has to be in **Applications**. A copy from before December 27, 2026 can't do that yet,
