@@ -33,3 +33,7 @@ If nothing shows up: Type an address, and enter the one PC 1 shows. Guest wifi u
 Over the internet:
 You: Online Match, Host on this PC, pick a map, and send your friend the code. Only give it to friends, it has your IP address in it.
 Your friend: Online Match, Type a code.
+
+Two against two, over the internet:
+You: Online 2v2, Host on this PC, pick a map, send the code to up to three friends, then Start the match. Bots take the free seats.
+Your friends: Online 2v2, Type a code.

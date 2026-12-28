@@ -2,8 +2,8 @@
 
 ![Pool Pill, a see-through water park tube floating on the sea](pool_pill.jpg)
 
-1v1 ping pong with pool noodles and a giant beach ball. Slide, dash and ride the walls of a water park, and hit the ball into the other
-side's target. Play against a bot, or against a friend on the same wifi or over the internet.
+1v1 and 2v2 ping pong with pool noodles and a giant beach ball. Slide, dash and ride the walls of a water park, and hit the ball into the other
+side's target. Play against a bot, against a friend on the same wifi or over the internet, or online two against two.
 
 Four maps: **Pool Pill**, a see-through pill on the ocean. **Rooftop**, a water park on top of the city. **Polar Plunge**, a half pipe of ice bent into
 a ring. **Rapids**, a river you can slide on and dive under.
@@ -59,6 +59,12 @@ Both of you need the same version of the game. Mac and Windows can play each oth
 1. One of you picks **Online Match**, then **Host on this PC**, then a map, and sends the other one the code. Only give it to friends, it has your IP address in it.
 2. The other picks **Online Match**, then **Type a code**.
 3. If nobody gets in: turn off a VPN on the hosting side, or let the other one host. Some routers need UDP port 24840 opened by hand.
+
+**Two against two** (new, only over the internet)
+
+1. One of you picks **Online 2v2**, then **Host on this PC**, then a map, and sends the code to up to three friends.
+2. The others pick **Online 2v2**, then **Type a code**.
+3. The host presses **Start the match** when everybody is in. Bots take the free seats. Every map has its own 2v2 version.
 
 ## Updates
 
