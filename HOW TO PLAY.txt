@@ -7,7 +7,7 @@ THE FIRST START
    The Mac says it can't check the app. Click Done.
 2. Open System Settings > Privacy & Security, scroll down and click
    Open Anyway next to P4, then confirm.
-3. From now on it starts like any other app. Any key skips the intro.
+3. From now on it starts like any other app. Space or Esc skips the intro.
 If it asks to find devices on your local network, click Allow. Playing on the same wifi needs that.
 
 CONTROLS                       Mouse and keyboard      Gamepad
