@@ -12,8 +12,8 @@
 ## How it plays
 
 - **Slide on everything.** Floors, ramps, walls, even upside down through a loop. Down a ramp you get faster, up a ramp you take off.
-- **Swing on time.** The game goes into slow-mo while you aim. Let go when the ring closes on the gold band: the better your timing, the faster the ball gets.
-- **Score.** Hit the ball into the other side's goal, and keep it out of yours. The first to five wins, unless the host picks another number.
+- **Swing on time.** The game goes into slow-mo while you aim. Let go when the ring closes on the gold band: the better your timing, the faster the ball gets. Hit it while you're fast yourself and it flies even harder.
+- **Score.** Hit the ball into the other side's goal, and keep it out of yours. The faster the ball gets, the bigger the goals grow. The first to five wins, unless the host picks another number.
 - **Fill your ring.** Playing and hitting the ball charges your ult, and everybody has their own.
 - **Watch it back.** After a match the best moment returns as *The Fin-isher*, then come everybody's stats. The best player takes the Golden Noodle into the next match.
 
@@ -40,8 +40,8 @@
 <td width="50%" align="center" valign="top"><img src="pictures/rooftop.webp" alt="Rooftop" width="400"><br>A water park on top of the city.</td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="top"><img src="pictures/polar_plunge.webp" alt="Polar Plunge" width="400"><br>A half pipe of ice, bent into a ring.</td>
-<td width="50%" align="center" valign="top"><img src="pictures/rapids.webp" alt="Rapids" width="400"><br>A river full of driftwood. Slide on it, or dive under.</td>
+<td width="50%" align="center" valign="top"><img src="pictures/polar_plunge.webp" alt="Polar Plunge" width="400"><br>A half pipe of ice, bent into a ring, with a luge and a ski jump above it.</td>
+<td width="50%" align="center" valign="top"><img src="pictures/rapids.webp" alt="Rapids" width="400"><br>A dry canyon. Its stream speeds you up, the loop and the ramps take you high.</td>
 </tr>
 </table>
 
@@ -99,4 +99,4 @@ For Macs with an Apple chip (M1 or newer) and macOS 13 or newer.
 
 The game updates itself: when there's a new version, the menu's first page says so. One click and it starts again with everything new.
 
-It's still being made, so things change a lot. Made with [Godot](https://godotengine.org), licenses in [LICENSES.txt](LICENSES.txt).
+It's still being made, so things change a lot. Made with [Godot](https://godotengine.org), its licenses are in the game's settings.
