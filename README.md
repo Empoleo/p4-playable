@@ -50,6 +50,15 @@ Every court has a bigger version for 2v2.
 ## What's new
 
 <details open>
+<summary><b>Hits slow you down, calmer spurts</b> (2026.12.29.2)</summary>
+
+- Hitting the ball slows you down, but it doesn't stop you anymore.
+- Bots go after the ball if nobody hits it at the start of a round.
+- The blue dash arcs at the water spurts and the big DASHES FULL are only in the tutorial now. Matches look like before.
+
+</details>
+
+<details>
 <summary><b>Faster dashes, a clearer tutorial</b> (2026.12.29)</summary>
 
 - The ball tops out at 99, whatever hits it.
@@ -95,13 +104,6 @@ Every court has a bigger version for 2v2.
 - The volume sliders go up to 200%.
 - After a match there's a button back to the menu, and the page only moves when you hold Tab.
 - Choices in the menus go around both ways.
-
-</details>
-
-<details>
-<summary><b>A calmer octopus</b> (2026.12.28.3)</summary>
-
-- The octopus's arms stay out of the camera in his Fin-isher.
 
 </details>
 
