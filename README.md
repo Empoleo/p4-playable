@@ -47,6 +47,64 @@
 
 Every court has a bigger version for 2v2.
 
+## What's new
+
+<details open>
+<summary><b>Faster dashes, a clearer tutorial</b> (2026.12.29)</summary>
+
+- The ball tops out at 99, whatever hits it.
+- You can run and slide faster, and a dash is faster the faster you already are.
+- Hitting the ball stops you and knocks you back harder, so it gets away from you. Hitting your own ball again speeds it up a bit more.
+- Water spurts show the two dash arcs. Run in and both your dashes are full, and now you really see and hear it.
+- The stream in Rapids pushes harder and has big yellow arrows: slide along with them.
+- The tutorial teaches hitting the ball step by step. The ball waits for you until you let go.
+- Angler: her shot ends her ult and is a bit softer.
+- The ball flies further away in the intro. The octopus's goatee stays on his chin.
+
+</details>
+
+<details>
+<summary><b>Dry Rapids, taller Polar Plunge</b> (2026.12.28.6)</summary>
+
+- Rapids is a dry canyon now, with a stream on the floor that speeds up a slide. No more water to sink into, nothing drifts around.
+- Polar Plunge has an upper floor: a luge, a ski jump and more pipe.
+- Speed shots: hit the ball while you're fast and it flies harder.
+- The goals grow as the ball gets faster, so long rallies come to an end.
+- Hitting your own ball again speeds it up a little.
+- Angler: a hard shot takes time off her glow.
+
+</details>
+
+<details>
+<summary><b>Quieter, and cleaner outlines</b> (2026.12.28.5)</summary>
+
+- The game starts at half the volume it had.
+- The sound effect slider changes every sound now.
+- Look behind you in a slide and you turn around.
+- No more blurry outlines on the swimmers.
+- Only Space or Esc skips the intro.
+
+</details>
+
+<details>
+<summary><b>Much smarter bots, trickier goals</b> (2026.12.28.4)</summary>
+
+- Bots move much better and get to where the ball is going. Hard is hard now.
+- Goals are smaller, with things standing in front of them on every map.
+- Whoever got scored on has the ball on their side next. It starts slower and builds up faster.
+- The volume sliders go up to 200%.
+- After a match there's a button back to the menu, and the page only moves when you hold Tab.
+- Choices in the menus go around both ways.
+
+</details>
+
+<details>
+<summary><b>A calmer octopus</b> (2026.12.28.3)</summary>
+
+- The octopus's arms stay out of the camera in his Fin-isher.
+
+</details>
+
 ## Play with friends
 
 Windows and Mac play each other. You all need the same version of the game.

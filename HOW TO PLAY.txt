@@ -29,7 +29,7 @@ New to it? Start with Tutorial, it teaches every move. K skips a lesson. In Prac
 Runs slowly? Esc, Settings, and pick lower graphics or a lower resolution.
 
 UPDATES
-When there's a new version, the menu's first page says so. Click it, and the game gets what changed and starts again.
+When there's a new version, the menu's first page says so. Click it, and the game gets what changed and starts again. What's new is in the settings.
 
 AFTER A MATCH
 The best moment comes back as The Fin-isher, then everybody's stats. Space skips the replay, and turns the page on the stats.
