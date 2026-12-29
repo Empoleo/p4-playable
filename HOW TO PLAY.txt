@@ -24,6 +24,7 @@ A mouse works much better than a trackpad. Ctrl slides too.
 C swaps your character, X changes your noodle's color. Esc opens the menu
 (restart, sensitivity, music, sounds, screen, graphics, UI size, every key, quit).
 Let go when the ring closes on the gold band. That's a Perfect.
+The faster you move, the harder you hit. The faster the ball gets, the bigger the goals grow.
 New to it? Start with Tutorial, it teaches every move. K skips a lesson. In Practice, 1 to 5 set how hard the partner serves, T switches it off.
 Runs slowly? Esc, Settings, and pick lower graphics or a lower resolution.
 
