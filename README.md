@@ -50,60 +50,64 @@ Every court has a bigger version for 2v2.
 ## What's new
 
 <details open>
-<summary><b>Hits slow you down, calmer spurts</b> (2026.12.29.2)</summary>
+<summary><b>Smarter bots and a livelier ball</b> (2026.12.29.3)</summary>
 
-- Hitting the ball slows you down, but it doesn't stop you anymore.
-- Bots go after the ball if nobody hits it at the start of a round.
-- The blue dash arcs at the water spurts and the big DASHES FULL are only in the tutorial now. Matches look like before.
-
-</details>
-
-<details>
-<summary><b>Faster dashes, a clearer tutorial</b> (2026.12.29)</summary>
-
-- The ball tops out at 99, whatever hits it.
-- You can run and slide faster, and a dash is faster the faster you already are.
-- Hitting the ball stops you and knocks you back harder, so it gets away from you. Hitting your own ball again speeds it up a bit more.
-- Water spurts show the two dash arcs. Run in and both your dashes are full, and now you really see and hear it.
-- The stream in Rapids pushes harder and has big yellow arrows: slide along with them.
-- The tutorial teaches hitting the ball step by step. The ball waits for you until you let go.
-- Angler: her shot ends her ult and is a bit softer.
-- The ball flies further away in the intro. The octopus's goatee stays on his chin.
+- Bots move a lot faster and defend their goal better
+- You bounce off your own ball now
+- Hits send the ball off faster and rallies speed up slower
+- The ball slowly loses speed in the air
+- You can hit your own ball again sooner
+- Cleaner score bar and match info
+- The Golden Noodle always goes to the winning team
+- Calmer camera in The Fin-isher
+- New menu icons and a cleaner What's new page
+- Shorter boat jumps and longer dashes in the intro
 
 </details>
 
 <details>
-<summary><b>Dry Rapids, taller Polar Plunge</b> (2026.12.28.6)</summary>
+<summary><b>Better hits and bots</b> (2026.12.29.2)</summary>
 
-- Rapids is a dry canyon now, with a stream on the floor that speeds up a slide. No more water to sink into, nothing drifts around.
-- Polar Plunge has an upper floor: a luge, a ski jump and more pipe.
-- Speed shots: hit the ball while you're fast and it flies harder.
-- The goals grow as the ball gets faster, so long rallies come to an end.
-- Hitting your own ball again speeds it up a little.
-- Angler: a hard shot takes time off her glow.
+- Hitting the ball slows you down instead of stopping you
+- Bots now go for the ball if nobody hits it at the start
+- The dash marks on water spurts only show in the tutorial
 
 </details>
 
 <details>
-<summary><b>Quieter, and cleaner outlines</b> (2026.12.28.5)</summary>
+<summary><b>Faster movement and a better tutorial</b> (2026.12.29)</summary>
 
-- The game starts at half the volume it had.
-- The sound effect slider changes every sound now.
-- Look behind you in a slide and you turn around.
-- No more blurry outlines on the swimmers.
-- Only Space or Esc skips the intro.
+- Higher top speed for players
+- Dashes are faster if you're already moving fast
+- The ball now caps at 99 speed
+- More knockback when you hit the ball
+- Hitting your own ball again speeds it up more
+- The stream in Rapids pushes harder and has yellow arrows
+- The tutorial teaches hitting the ball step by step
+- Angler's ult ends after one shot and that shot is weaker
+- Fixed the octopus beard
 
 </details>
 
 <details>
-<summary><b>Much smarter bots, trickier goals</b> (2026.12.28.4)</summary>
+<summary><b>Rapids and Polar Plunge rework</b> (2026.12.28.6)</summary>
 
-- Bots move much better and get to where the ball is going. Hard is hard now.
-- Goals are smaller, with things standing in front of them on every map.
-- Whoever got scored on has the ball on their side next. It starts slower and builds up faster.
-- The volume sliders go up to 200%.
-- After a match there's a button back to the menu, and the page only moves when you hold Tab.
-- Choices in the menus go around both ways.
+- Rapids has no more deep water
+- Slide in the Rapids stream to go faster
+- Polar Plunge has a new upper area with more ramps
+- The ball flies harder if you hit it while moving fast
+- Goals get bigger as the ball gets faster
+
+</details>
+
+<details>
+<summary><b>Sound and visual fixes</b> (2026.12.28.5)</summary>
+
+- The game is quieter by default
+- The sound effects slider now works on every sound
+- Look behind you while sliding to turn around
+- Fixed the blurry outlines on characters
+- Only Space or Esc skips the intro
 
 </details>
 
