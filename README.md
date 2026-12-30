@@ -13,6 +13,7 @@
 
 - **Slide on everything.** Floors, ramps, walls, even upside down through a loop. Down a ramp you get faster, up a ramp you take off.
 - **Swing on time.** The game goes into slow-mo while you aim. Let go when the ring closes on the gold band: the better your timing, the faster the ball gets. Hit it while you're fast yourself and it flies even harder.
+- **Four shots, two buttons.** Drive it, chop it up ahead of you, drop it short or loop it in with topspin.
 - **Score.** Hit the ball into the other side's goal, and keep it out of yours. The faster the ball gets, the bigger the goals grow. The first to five wins, unless the host picks another number.
 - **Fill your ring.** Playing and hitting the ball charges your ult, and everybody has their own.
 - **Watch it back.** After a match the best moment returns as *The Fin-isher*, then come everybody's stats. The best player takes the Golden Noodle into the next match.
@@ -50,6 +51,25 @@ Every court has a bigger version for 2v2.
 ## What's new
 
 <details open>
+<summary><b>Four shots and a longer tutorial</b> (2026.12.30)</summary>
+
+- Four shots now: hold left or right click and let go or click the other one
+- Right click is a chop that pops the ball ahead of you for your next hit
+- Hold left and click right for a drop shot that brakes and sinks
+- Hold right and click left for topspin that loops in and speeds up off the floor
+- Every shot has its own noodle move and the noodle wobbles after a hit
+- The tutorial has three new lessons for the chop and the drop shot and topspin
+- The tutorial asks for two ults with every character and you can go back to any of them
+- The tutorial ends with a page that takes you to a match or the menu or an ult again
+- The menu says who you play as and every character has a new line
+- Tab opens and closes the panel at the top right of a match
+- Right click doesn't turn the camera to the ball anymore
+- What's new has its own button on the first page of the menu
+- The angler has her lantern out front on her boat in the intro
+
+</details>
+
+<details>
 <summary><b>Smarter bots and a livelier ball</b> (2026.12.29.3)</summary>
 
 - Bots move a lot faster and defend their goal better
@@ -100,17 +120,6 @@ Every court has a bigger version for 2v2.
 
 </details>
 
-<details>
-<summary><b>Sound and visual fixes</b> (2026.12.28.5)</summary>
-
-- The game is quieter by default
-- The sound effects slider now works on every sound
-- Look behind you while sliding to turn around
-- Fixed the blurry outlines on characters
-- Only Space or Esc skips the intro
-
-</details>
-
 ## Play with friends
 
 Windows and Mac play each other. You all need the same version of the game.
@@ -140,7 +149,9 @@ Only give the code to friends, it has your IP address in it.
 | Slide, ride walls, climb | Hold <kbd>Ctrl</kbd> (on a Mac <kbd>Option</kbd>) | Hold <kbd>B</kbd> |
 | Dash | <kbd>Shift</kbd> | <kbd>LB</kbd> |
 | Swing | Hold left mouse, let go to hit | Hold <kbd>RT</kbd>, let go |
-| Look at the ball | Hold right mouse | Hold <kbd>LT</kbd> |
+| Chop, pops the ball ahead | Hold right mouse, let go | Hold <kbd>LT</kbd>, let go |
+| Drop shot, brakes and sinks | Hold left, click right | Hold <kbd>RT</kbd>, press <kbd>LT</kbd> |
+| Topspin, loops where you look | Hold right, click left | Hold <kbd>LT</kbd>, press <kbd>RT</kbd> |
 | Ult, when the ring is full | <kbd>Q</kbd> | <kbd>RB</kbd> |
 
 <kbd>Esc</kbd> opens the settings, your own keys too. New to it? Start with **Tutorial**, it teaches every move, one at a time.
