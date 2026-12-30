@@ -17,19 +17,22 @@ Slide, ride walls, climb       Hold Option             Hold B
 Dash                           Shift                   LB
 Swing                          Hold left mouse,        Hold RT,
                                let go to hit           let go to hit
-Look at the ball               Hold right mouse        Hold LT
+Chop, pops the ball ahead      Hold right mouse        Hold LT
+Drop shot, brakes and sinks    Hold left, click right  Hold RT, press LT
+Topspin, loops at the target   Hold right, click left  Hold LT, press RT
 Ult, when the ring is full     Q                       RB
 
 A mouse works much better than a trackpad. Ctrl slides too.
 C swaps your character, X changes your noodle's color. Esc opens the menu
 (restart, sensitivity, music, sounds, screen, graphics, UI size, every key, quit).
+In a match, Tab opens and closes the panel at the top right.
 Let go when the ring closes on the gold band. That's a Perfect.
 The faster you move, the harder you hit. The faster the ball gets, the bigger the goals grow.
 New to it? Start with Tutorial, it teaches every move. K skips a lesson. In Practice, 1 to 5 set how hard the partner serves, T switches it off.
 Runs slowly? Esc, Settings, and pick lower graphics or a lower resolution.
 
 UPDATES
-When there's a new version, the menu's first page says so. Click it, and the game gets what changed and starts again. What's new is in the settings.
+When there's a new version, the menu's first page says so. Click it, and the game gets what changed and starts again. What's new has its own button there.
 
 AFTER A MATCH
 The best moment comes back as The Fin-isher, then everybody's stats. Space skips the replay, and turns the page on the stats.
