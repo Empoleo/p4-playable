@@ -12,7 +12,7 @@ Dash                           Shift                   LB
 Swing                          Hold left mouse,        Hold RT,
                                let go to hit           let go to hit
 Chop, pops the ball ahead      Hold right mouse        Hold LT
-Drop shot, brakes and sinks    Hold left, click right  Hold RT, press LT
+Dropspin, dives                Hold left, click right  Hold RT, press LT
 Topspin, loops at the target   Hold right, click left  Hold LT, press RT
 Ult, when the ring is full     Q                       RB
 
