@@ -51,6 +51,16 @@ Every court has a bigger version for 2v2.
 ## What's new
 
 <details open>
+<summary><b>A real shark and smoother slides</b> (2026.12.30.2)</summary>
+
+- The What's new button at the top right of the menu is called Changelog now
+- The shark is a real shark with teeth when he leaps between platforms in his ult
+- No more thin black lines in the shark's shadow
+- Slide water flows around your feet and no longer starts in a straight cut between them
+
+</details>
+
+<details>
 <summary><b>Four shots and a longer tutorial</b> (2026.12.30)</summary>
 
 - Four shots now: hold left or right click and let go or click the other one
@@ -106,17 +116,6 @@ Every court has a bigger version for 2v2.
 - The tutorial teaches hitting the ball step by step
 - Angler's ult ends after one shot and that shot is weaker
 - Fixed the octopus beard
-
-</details>
-
-<details>
-<summary><b>Rapids and Polar Plunge rework</b> (2026.12.28.6)</summary>
-
-- Rapids has no more deep water
-- Slide in the Rapids stream to go faster
-- Polar Plunge has a new upper area with more ramps
-- The ball flies harder if you hit it while moving fast
-- Goals get bigger as the ball gets faster
 
 </details>
 
