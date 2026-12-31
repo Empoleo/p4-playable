@@ -51,6 +51,13 @@ Every court has a bigger version for 2v2.
 ## What's new
 
 <details open>
+<summary><b>Crash fix for the playtest</b> (2026.12.31.3)</summary>
+
+- Playtest: no more crash when you smack something out of the enemy's hands
+
+</details>
+
+<details>
 <summary><b>Dropspin and noodles in your color</b> (2026.12.31.2)</summary>
 
 - The drop shot is dropspin now: it flies like topspin but curves down instead of up
@@ -91,16 +98,6 @@ Every court has a bigger version for 2v2.
 - The songs have their own file now so there's room for new things in the game
 - This update is about 45 MB because it gets that file once
 - Keep all the files in the game's folder together or there's no music
-
-</details>
-
-<details>
-<summary><b>A real shark and smoother slides</b> (2026.12.30.2)</summary>
-
-- The What's new button at the top right of the menu is called Changelog now
-- The shark is a real shark with teeth when he leaps between platforms in his ult
-- No more thin black lines in the shark's shadow
-- Slide water flows around your feet and no longer starts in a straight cut between them
 
 </details>
 
