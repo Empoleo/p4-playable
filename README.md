@@ -51,6 +51,15 @@ Every court has a bigger version for 2v2.
 ## What's new
 
 <details open>
+<summary><b>Dropspin and noodles in your color</b> (2026.12.31.2)</summary>
+
+- The drop shot is dropspin now: it flies like topspin but curves down instead of up
+- You smack dropspin down over the top and slice a chop along the bottom
+- Your noodle lights up and splashes in the color you picked
+
+</details>
+
+<details>
 <summary><b>Chests and clams in the playtest</b> (2026.12.31)</summary>
 
 - Playtest: treasure chests on the looting islands that break with one smack
@@ -92,25 +101,6 @@ Every court has a bigger version for 2v2.
 - The shark is a real shark with teeth when he leaps between platforms in his ult
 - No more thin black lines in the shark's shadow
 - Slide water flows around your feet and no longer starts in a straight cut between them
-
-</details>
-
-<details>
-<summary><b>Four shots and a longer tutorial</b> (2026.12.30)</summary>
-
-- Four shots now: hold left or right click and let go or click the other one
-- Right click is a chop that pops the ball ahead of you for your next hit
-- Hold left and click right for a drop shot that brakes and sinks
-- Hold right and click left for topspin that loops in and speeds up off the floor
-- Every shot has its own noodle move and the noodle wobbles after a hit
-- The tutorial has three new lessons for the chop and the drop shot and topspin
-- The tutorial asks for two ults with every character and you can go back to any of them
-- The tutorial ends with a page that takes you to a match or the menu or an ult again
-- The menu says who you play as and every character has a new line
-- Tab opens and closes the panel at the top right of a match
-- Right click doesn't turn the camera to the ball anymore
-- What's new has its own button on the first page of the menu
-- The angler has her lantern out front on her boat in the intro
 
 </details>
 
