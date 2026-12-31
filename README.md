@@ -51,6 +51,20 @@ Every court has a bigger version for 2v2.
 ## What's new
 
 <details open>
+<summary><b>Chests and clams in the playtest</b> (2026.12.31)</summary>
+
+- Playtest: treasure chests on the looting islands that break with one smack
+- Playtest: floating platforms and ramps and walls around the ball on every fighting island
+- Playtest: no more grass and everything you see is solid now
+- Playtest: bigger whales and sea serpents and rocks that sit in the water
+- Playtest: cannonballs you smack at players explode where you aim without a lock
+- Playtest: clearer sign for who is locking on to you and no more countdown
+- Playtest: the shark's ult stays on the island
+- Playtest: the kraken comes sooner
+
+</details>
+
+<details>
 <summary><b>New islands in the playtest</b> (2026.12.30.4)</summary>
 
 - All eight islands in the playtest are new with slides and ramps and loops everywhere
@@ -97,22 +111,6 @@ Every court has a bigger version for 2v2.
 - Right click doesn't turn the camera to the ball anymore
 - What's new has its own button on the first page of the menu
 - The angler has her lantern out front on her boat in the intro
-
-</details>
-
-<details>
-<summary><b>Smarter bots and a livelier ball</b> (2026.12.29.3)</summary>
-
-- Bots move a lot faster and defend their goal better
-- You bounce off your own ball now
-- Hits send the ball off faster and rallies speed up slower
-- The ball slowly loses speed in the air
-- You can hit your own ball again sooner
-- Cleaner score bar and match info
-- The Golden Noodle always goes to the winning team
-- Calmer camera in The Fin-isher
-- New menu icons and a cleaner What's new page
-- Shorter boat jumps and longer dashes in the intro
 
 </details>
 
