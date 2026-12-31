@@ -1,7 +1,7 @@
 P4: Ping Pong Pool Parkour
 
 START
-Keep P4.exe and P4.pck in the same folder and start P4.exe. Space or Esc skips the intro.
+Keep P4.exe, P4.pck and P4-songs.pck in the same folder and start P4.exe. Space or Esc skips the intro.
 If Windows doesn't know the app: More info, then Run anyway.
 
 CONTROLS                       Mouse and keyboard      Gamepad

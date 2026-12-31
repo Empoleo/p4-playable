@@ -51,6 +51,15 @@ Every court has a bigger version for 2v2.
 ## What's new
 
 <details open>
+<summary><b>Room for more</b> (2026.12.30.3)</summary>
+
+- The songs have their own file now so there's room for new things in the game
+- This update is about 45 MB because it gets that file once
+- Keep all the files in the game's folder together or there's no music
+
+</details>
+
+<details>
 <summary><b>A real shark and smoother slides</b> (2026.12.30.2)</summary>
 
 - The What's new button at the top right of the menu is called Changelog now
@@ -101,21 +110,6 @@ Every court has a bigger version for 2v2.
 - Hitting the ball slows you down instead of stopping you
 - Bots now go for the ball if nobody hits it at the start
 - The dash marks on water spurts only show in the tutorial
-
-</details>
-
-<details>
-<summary><b>Faster movement and a better tutorial</b> (2026.12.29)</summary>
-
-- Higher top speed for players
-- Dashes are faster if you're already moving fast
-- The ball now caps at 99 speed
-- More knockback when you hit the ball
-- Hitting your own ball again speeds it up more
-- The stream in Rapids pushes harder and has yellow arrows
-- The tutorial teaches hitting the ball step by step
-- Angler's ult ends after one shot and that shot is weaker
-- Fixed the octopus beard
 
 </details>
 
