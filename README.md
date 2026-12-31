@@ -51,6 +51,18 @@ Every court has a bigger version for 2v2.
 ## What's new
 
 <details open>
+<summary><b>New islands in the playtest</b> (2026.12.30.4)</summary>
+
+- All eight islands in the playtest are new with slides and ramps and loops everywhere
+- New cannonballs and a new golden pearl and sea serpents and whales on the water
+- Cannonballs aim ahead of your boat and you catch them like the beach ball
+- The boat follows you in smooth turns while you're off the wheel
+- The shark's ult finds its way over the islands
+- The kraken comes a little sooner
+
+</details>
+
+<details>
 <summary><b>Room for more</b> (2026.12.30.3)</summary>
 
 - The songs have their own file now so there's room for new things in the game
@@ -101,15 +113,6 @@ Every court has a bigger version for 2v2.
 - Calmer camera in The Fin-isher
 - New menu icons and a cleaner What's new page
 - Shorter boat jumps and longer dashes in the intro
-
-</details>
-
-<details>
-<summary><b>Better hits and bots</b> (2026.12.29.2)</summary>
-
-- Hitting the ball slows you down instead of stopping you
-- Bots now go for the ball if nobody hits it at the start
-- The dash marks on water spurts only show in the tutorial
 
 </details>
 
