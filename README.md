@@ -51,6 +51,21 @@ Every court has a bigger version for 2v2.
 ## What's new
 
 <details open>
+<summary><b>Bigger spins and islands up to the sky</b> (2026.12.31.4)</summary>
+
+- Topspin goes way up and over and dropspin way down and under and both end up where you aim
+- Hold Tab to lock on to the ball
+- The panel in a match is on P now
+- Playtest: the fighting islands go up to the top of the bubble with long straight ramps down
+- Playtest: a treasure map while it loads and no more hiccup at the next island
+- Playtest: spurts of oil and lava and more and big things in the water next to the goals
+- Playtest: the ball never resets in a fight and swings wait like in the normal game
+- Playtest: islands take their pearls along when they sink except the ones you moved
+- Playtest: a name badge over the other captain and pearls right where you jump
+
+</details>
+
+<details>
 <summary><b>Crash fix for the playtest</b> (2026.12.31.3)</summary>
 
 - Playtest: no more crash when you smack something out of the enemy's hands
@@ -89,15 +104,6 @@ Every court has a bigger version for 2v2.
 - The boat follows you in smooth turns while you're off the wheel
 - The shark's ult finds its way over the islands
 - The kraken comes a little sooner
-
-</details>
-
-<details>
-<summary><b>Room for more</b> (2026.12.30.3)</summary>
-
-- The songs have their own file now so there's room for new things in the game
-- This update is about 45 MB because it gets that file once
-- Keep all the files in the game's folder together or there's no music
 
 </details>
 
