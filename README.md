@@ -51,6 +51,14 @@ Every court has a bigger version for 2v2.
 ## What's new
 
 <details open>
+<summary><b>The treasure map tells the truth</b> (2026.12.31.6)</summary>
+
+- Playtest: the shark ship on the loading screen shows how far the loading really is and it's over sooner
+- Playtest: a button back to the menu after a match
+
+</details>
+
+<details>
 <summary><b>Pearls over the ramps</b> (2026.12.31.5)</summary>
 
 - Playtest: your boat picks up the pearls over the ramps now
@@ -85,20 +93,6 @@ Every court has a bigger version for 2v2.
 - The drop shot is dropspin now: it flies like topspin but curves down instead of up
 - You smack dropspin down over the top and slice a chop along the bottom
 - Your noodle lights up and splashes in the color you picked
-
-</details>
-
-<details>
-<summary><b>Chests and clams in the playtest</b> (2026.12.31)</summary>
-
-- Playtest: treasure chests on the looting islands that break with one smack
-- Playtest: floating platforms and ramps and walls around the ball on every fighting island
-- Playtest: no more grass and everything you see is solid now
-- Playtest: bigger whales and sea serpents and rocks that sit in the water
-- Playtest: cannonballs you smack at players explode where you aim without a lock
-- Playtest: clearer sign for who is locking on to you and no more countdown
-- Playtest: the shark's ult stays on the island
-- Playtest: the kraken comes sooner
 
 </details>
 
