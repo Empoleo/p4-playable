@@ -51,6 +51,13 @@ Every court has a bigger version for 2v2.
 ## What's new
 
 <details open>
+<summary><b>Pearls over the ramps</b> (2026.12.31.5)</summary>
+
+- Playtest: your boat picks up the pearls over the ramps now
+
+</details>
+
+<details>
 <summary><b>Bigger spins and islands up to the sky</b> (2026.12.31.4)</summary>
 
 - Topspin goes way up and over and dropspin way down and under and both end up where you aim
@@ -92,18 +99,6 @@ Every court has a bigger version for 2v2.
 - Playtest: clearer sign for who is locking on to you and no more countdown
 - Playtest: the shark's ult stays on the island
 - Playtest: the kraken comes sooner
-
-</details>
-
-<details>
-<summary><b>New islands in the playtest</b> (2026.12.30.4)</summary>
-
-- All eight islands in the playtest are new with slides and ramps and loops everywhere
-- New cannonballs and a new golden pearl and sea serpents and whales on the water
-- Cannonballs aim ahead of your boat and you catch them like the beach ball
-- The boat follows you in smooth turns while you're off the wheel
-- The shark's ult finds its way over the islands
-- The kraken comes a little sooner
 
 </details>
 
