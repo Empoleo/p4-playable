@@ -51,6 +51,14 @@ Every court has a bigger version for 2v2.
 ## What's new
 
 <details open>
+<summary><b>Room for more islands</b> (2026.12.31.7)</summary>
+
+- The pirate islands have their own file now so there's room for new things in the game
+- This update is about 50 MB because it gets that file once
+
+</details>
+
+<details>
 <summary><b>The treasure map tells the truth</b> (2026.12.31.6)</summary>
 
 - Playtest: the shark ship on the loading screen shows how far the loading really is and it's over sooner
@@ -84,15 +92,6 @@ Every court has a bigger version for 2v2.
 <summary><b>Crash fix for the playtest</b> (2026.12.31.3)</summary>
 
 - Playtest: no more crash when you smack something out of the enemy's hands
-
-</details>
-
-<details>
-<summary><b>Dropspin and noodles in your color</b> (2026.12.31.2)</summary>
-
-- The drop shot is dropspin now: it flies like topspin but curves down instead of up
-- You smack dropspin down over the top and slice a chop along the bottom
-- Your noodle lights up and splashes in the color you picked
 
 </details>
 

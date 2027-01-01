@@ -6,7 +6,7 @@
 	<dict>
 		<key>Resources/P4.pck</key>
 		<data>
-		BY6et7+yN2C7NqOXXUeoI3VHfMs=
+		oT9eGZqRFJTVyeCfwBazJGXms6g=
 		</data>
 		<key>Resources/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -15,6 +15,10 @@
 		<key>Resources/P4-songs.pck</key>
 		<data>
 		dp8nRvZixcCyF35ymV2yJgeeFr0=
+		</data>
+		<key>Resources/P4-islands.pck</key>
+		<data>
+		GYVnHSFkkcZ8Y7WD3EB6P797CPE=
 		</data>
 		<key>Resources/icon.icns</key>
 		<data>
@@ -27,11 +31,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			BY6et7+yN2C7NqOXXUeoI3VHfMs=
+			oT9eGZqRFJTVyeCfwBazJGXms6g=
 			</data>
 			<key>hash2</key>
 			<data>
-			WrHTVPa9oqm3g1xkgYtNVokjYDIbTwVIgq9PNWVX62w=
+			XGawTDZenQNA1Qi3uqKAUvWaiWjQvrTFQc1rPgTk22I=
 			</data>
 		</dict>
 		<key>Resources/PrivacyInfo.xcprivacy</key>
@@ -54,6 +58,17 @@
 			<key>hash2</key>
 			<data>
 			7qjapaM/t8Z7g/+niAP3DGjZ39cD+5XVOyHB65r0XGc=
+			</data>
+		</dict>
+		<key>Resources/P4-islands.pck</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			GYVnHSFkkcZ8Y7WD3EB6P797CPE=
+			</data>
+			<key>hash2</key>
+			<data>
+			rSGHJKMPp3I96B2BMnyyK9U9ujq6Efx8rW82K1lA6GM=
 			</data>
 		</dict>
 		<key>Resources/icon.icns</key>
